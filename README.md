@@ -203,11 +203,3 @@ Cada serviço tem uma responsabilidade única, facilitando testes e manutenção
 - Arquivo `.env` está no `.gitignore`
 - Tokens são obtidos dinamicamente via autenticação
 
-## 📄 Licença
-
-Este projeto foi desenvolvido para fins de teste/avaliação.
-
-## 👤 Autor
-
-Desenvolvido seguindo as melhores práticas de programação Python e Clean Code.
-
